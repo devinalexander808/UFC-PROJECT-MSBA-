@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Test upcoming UFC events
+      - name: Inspect UFC API structure
         env:
           UFC_FEED_TOKEN: ${{ secrets.UFC_FEED_TOKEN }}
           UFC_FEED_URL: ${{ secrets.UFC_FEED_URL }}
@@ -20,20 +20,48 @@ jobs:
           import os
           import json
           import urllib.request
+          import urllib.parse
 
-          url = os.environ["UFC_FEED_URL"].rstrip("/")
-          request = urllib.request.Request(
-              url + "/events?org=ufc&status=upcoming&limit=5",
-              headers={
-                  "Authorization": "Bearer " + os.environ["UFC_FEED_TOKEN"],
-                  "Accept": "application/json"
-              }
-          )
+          base = os.environ["UFC_FEED_URL"].rstrip("/")
+          token = os.environ["UFC_FEED_TOKEN"]
 
-          with urllib.request.urlopen(request, timeout=30) as response:
-              data = json.load(response)
-              print("HTTP status:", response.status)
-              print("Remaining requests:", response.headers.get("X-RateLimit-Remaining"))
-              print("Upcoming events returned:", len(data["data"]))
-              print("API connection successful!")
+          def fetch(endpoint):
+              request = urllib.request.Request(
+                  base + endpoint,
+                  headers={
+                      "Authorization": "Bearer " + token,
+                      "Accept": "application/json"
+                  }
+              )
+              with urllib.request.urlopen(request, timeout=30) as response:
+                  print("HTTP status:", response.status)
+                  print("Remaining requests:",
+                        response.headers.get("X-RateLimit-Remaining"))
+                  return json.load(response)["data"]
+
+          def schema(value):
+              if isinstance(value, dict):
+                  return {k: schema(v) for k, v in value.items()}
+              if isinstance(value, list):
+                  return [schema(value[0])] if value else []
+              return type(value).__name__
+
+          events = fetch("/events?org=ufc&status=upcoming&limit=5")
+          print("Upcoming events:", len(events))
+
+          if events:
+              event_id = events[0].get("id") or events[0]["slug"]
+              event = fetch("/events/" + urllib.parse.quote(str(event_id), safe=""))
+              print("EVENT STRUCTURE:")
+              print(json.dumps(schema(event), indent=2))
+
+          fighters = fetch("/fighters?org=ufc&limit=1")
+
+          if fighters:
+              fighter_id = fighters[0].get("id") or fighters[0]["slug"]
+              fighter = fetch("/fighters/" + urllib.parse.quote(str(fighter_id), safe=""))
+              print("FIGHTER STRUCTURE:")
+              print(json.dumps(schema(fighter), indent=2))
+
+          print("Inspection complete!")
           PY
