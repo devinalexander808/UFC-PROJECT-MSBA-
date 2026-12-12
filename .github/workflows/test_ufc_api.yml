@@ -1,0 +1,39 @@
+name: Test UFC API
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test-api:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Test upcoming UFC events
+        env:
+          UFC_FEED_TOKEN: ${{ secrets.UFC_FEED_TOKEN }}
+          UFC_FEED_URL: ${{ secrets.UFC_FEED_URL }}
+        run: |
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+
+          url = os.environ["UFC_FEED_URL"].rstrip("/")
+          request = urllib.request.Request(
+              url + "/events?org=ufc&status=upcoming&limit=5",
+              headers={
+                  "Authorization": "Bearer " + os.environ["UFC_FEED_TOKEN"],
+                  "Accept": "application/json"
+              }
+          )
+
+          with urllib.request.urlopen(request, timeout=30) as response:
+              data = json.load(response)
+              print("HTTP status:", response.status)
+              print("Remaining requests:", response.headers.get("X-RateLimit-Remaining"))
+              print("Upcoming events returned:", len(data["data"]))
+              print("API connection successful!")
+          PY
