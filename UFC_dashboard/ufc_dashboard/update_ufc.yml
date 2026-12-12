@@ -1,0 +1,28 @@
+name: Update authorized UFC feed
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 */6 * * *'
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: UFC-Dashboard
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r UFC_dashboard/ufc_dashboard/requirements.txt
+      - run: python UFC_dashboard/ufc_dashboard/update_data.py
+        env:
+          UFC_FEED_URL: ${{ secrets.UFC_FEED_URL }}
+          UFC_FEED_TOKEN: ${{ secrets.UFC_FEED_TOKEN }}
+      - run: |
+          git config user.name github-actions[bot]
+          git config user.email github-actions[bot]@users.noreply.github.com
+          git add UFC_dashboard/ufc_dashboard/live_feed.json
+          git diff --cached --quiet || git commit -m 'Update authorized UFC feed'
+          git push origin HEAD:UFC-Dashboard
