@@ -8,6 +8,7 @@ from portraits import official, portrait_html
 from urllib.parse import quote
 from engine import load, fit, fighter_rows, profile, matchup
 from live_data import load_live
+from corner import predict, neutral
 from radar import comparison
 from fight_cards import history_html
 st.set_page_config(page_title='Fight Lab | UFC Analytics',page_icon='🥊',layout='wide')
@@ -55,9 +56,9 @@ if page=='Fight Predictor':
     a,b=st.columns(2); card(a,red,'#ff6268'); card(b,blue,'#65a9ff')
     if page=='Fight Predictor':
         with st.spinner('Preparing model…'): model,metrics=trained()
-        p=float(model.predict_proba(matchup(r,q,weight,title,meta['features']))[0,1]); rev=float(1-model.predict_proba(matchup(q,r,weight,title,meta['features']))[0,1])
-        st.markdown(f'<div class="panel"><div class="eyebrow">MODEL ESTIMATED WIN PROBABILITY</div><div class="probnum"><span style="color:#ff6268">{p:.1%}</span><span style="color:#65a9ff">{1-p:.1%}</span></div><div class="prob"><div style="width:{p*100}%;background:#e33c46"></div><div style="flex:1;background:#3479df"></div></div><b>Predicted winner: {html.escape(names[red if p>=.5 else blue])}</b><p class="muted">Original red fighter after corner swap: {rev:.1%} · {html.escape(weight)} · as of {date.date()}</p></div>',unsafe_allow_html=True)
-        st.caption('Separate random forest refit; estimates are not calibrated guarantees. Hypothetical matchups may be unrealistic.')
+        p=predict(model,r,q,weight,title,meta['features'])
+        st.markdown(f'<div class="panel"><div class="eyebrow">MODEL ESTIMATED WIN PROBABILITY</div><div class="probnum"><span style="color:#ff6268">{p:.1%}</span><span style="color:#65a9ff">{1-p:.1%}</span></div><div class="prob"><div style="width:{p*100}%;background:#e33c46"></div><div style="flex:1;background:#3479df"></div></div><b>Predicted winner: {html.escape(names[red if p>=.5 else blue])}</b><p class="muted">Corner-neutral average of both orientations · {html.escape(weight)} · as of {date.date()}</p></div>',unsafe_allow_html=True)
+        st.caption('Corner-neutral random forest refit; estimates are not calibrated guarantees. Hypothetical matchups may be unrealistic.')
     st.subheader('Tale of the tape')
     labels={'prior_wins':'Recorded wins','prior_losses':'Recorded losses','age':'Age (years)','height_inches':'Height (in)','reach_inches':'Reach (in)','stance':'Stance','prior_fights':'Recorded fights','prior_win_rate':'Historical win rate','recent_win_rate':'Recent win rate','prior_strike_accuracy':'Striking accuracy','prior_td_accuracy':'Takedown accuracy','prior_sub_avg':'Submission attempts / fight','prior_ctrl_avg':'Control seconds / fight','days_since_last':'Days since last fight'}
     def fmt(k,x):
@@ -74,7 +75,7 @@ if page=='Fight Predictor':
     st.markdown(history_html(live()[0], date, red, blue, names[red], names[blue]), unsafe_allow_html=True)
     st.caption('W = Win · L = Loss · D = Draw · NC = No contest · ? = Unavailable. Most recent first; all recorded divisions.')
     if page=='Fight Predictor':
-        st.subheader('Deployed model performance'); cols=st.columns(3)
+        st.subheader('Original refit performance (before corner averaging)'); cols=st.columns(3)
         for c,(k,val) in zip(cols,metrics.items()): c.metric(k,f'{val:.2%}' if k!='ROC AUC' else f'{val:.3f}')
     st.caption('Recorded histories only. Static profile measurements may not be historical snapshots. Portraits use verified registry entries when available; no affiliation implied.')
 elif page=='Upcoming Events':
@@ -102,11 +103,11 @@ elif page=='Upcoming Events':
                         st.subheader(name)
                         if url: st.link_button('UFC profile',url)
                 try:
-                    if not fight['corner_confirmed']: raise ValueError('Official corner assignments not confirmed')
+                    # Corner-neutral predictions do not require confirmed corners.
                     if fight['red_id']==fight['blue_id']: raise ValueError('Identical fighters')
                     if fight['weight'] not in eligible.weight_class_clean.values: raise ValueError('Unsupported weight class')
                     r=profile(rows,fight['red_id'],date); b=profile(rows,fight['blue_id'],date)
-                    p=float(model.predict_proba(matchup(r,b,fight['weight'],fight['title'],meta['features']))[0,1])
+                    p=predict(model,r,b,fight['weight'],fight['title'],meta['features'])
                     st.markdown(f'<div class="probnum"><span style="color:#ff6268">{p:.1%}</span><span style="color:#65a9ff">{1-p:.1%}</span></div><div class="prob"><div style="width:{p*100}%;background:#e33c46"></div><div style="flex:1;background:#3479df"></div></div>',unsafe_allow_html=True)
                     st.caption(f'Estimated probability as of {date.date()}; recorded data through {live_rows.event_date.max().date()}. Not a calibrated guarantee.')
                     with st.expander('Fighting style comparison'):
@@ -115,6 +116,10 @@ elif page=='Upcoming Events':
                         st.dataframe(detail,hide_index=True)
                 except (ValueError,KeyError) as exc: st.warning('Prediction unavailable: '+str(exc))
 elif page=='Model Performance':
+    from pathlib import Path
+    evaluation=Path(__file__).with_name('corner_evaluation.csv')
+    if evaluation.exists():
+        scores=pd.read_csv(evaluation); st.subheader('Corner-neutral evaluation'); st.dataframe(scores,hide_index=True); st.caption('Previously inspected holdout is exploratory, not a fresh independent test.')
     st.subheader('Original archived model comparison'); comp=v.merge(t,on='Model'); metric=st.selectbox('Metric',['balanced_accuracy','Accuracy','Balanced accuracy','ROC AUC','Brier']); st.plotly_chart(px.bar(comp.sort_values(metric),x=metric,y='Model',orientation='h',template='plotly_dark'),use_container_width=True); st.dataframe(comp,hide_index=True); st.caption('Model selected by validation balanced accuracy, not test accuracy. Archived scores are distinct from the live refit.')
     with st.expander('Methodology and limitations'):
         st.write('Historical corner imbalance motivated a 2010 modeling cutoff. Histories use strictly earlier fights; model selection uses chronological validation. Incomplete histories, static measurements and imperfect calibration limit predictions.')

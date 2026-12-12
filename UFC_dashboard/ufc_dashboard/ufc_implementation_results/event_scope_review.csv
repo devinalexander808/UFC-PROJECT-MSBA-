@@ -1,0 +1,1260 @@
+ufc_scope,event_name,fights
+False,2H2H - Pride & Honor,1
+False,AFC 1,1
+False,Adrenaline MMA 2: Miletich vs. Denny,1
+False,Affliction - Banned,10
+False,Affliction - Day of Reckoning,11
+False,BRI 3,1
+False,BodogFight - Clash of Nations,1
+False,BodogFight - Costa Rica 2/18,1
+False,BodogFight - St. Petersburg,1
+False,Brazil Open '97,2
+False,Bushido Europe - Rotterdam Rumble,2
+False,CWFC - Strike Force 2,1
+False,CWFC - Strike Force 3,1
+False,CWFC - Strike Force 4,1
+False,Cage Rage 11: Face Off,1
+False,Cage Rage 14: Punishment,1
+False,Cage Rage 16: Critical Condition,1
+False,Cage Rage 21: Judgement Day,1
+False,Cage Rage 23: Unbelievable,1
+False,Cage Rage 8: Knights of the Octagon,1
+False,DEEP 16,1
+False,DEEP 22,1
+False,DEEP 50 - Impact,1
+False,DREAM - Fight for Japan,11
+False,DREAM - Japan GP Final,8
+False,DREAM - New Year! 2011,10
+False,DREAM 10: Welterweight Grand Prix 2009 Final Round,8
+False,DREAM 11: Featherweight Grand Prix 2009 Final Round,9
+False,DREAM 12,9
+False,DREAM 13,7
+False,DREAM 14,8
+False,DREAM 15,7
+False,DREAM 16,10
+False,DREAM 17,11
+False,DREAM 18,8
+False,DREAM 1: Lightweight Grand Prix 2008 1st Round,10
+False,DREAM 2: Middleweight Grand Prix 2008 1st Round,8
+False,DREAM 3: Lightweight Grand Prix 2008 2nd Round,8
+False,DREAM 4: Middleweight Grand Prix 2008 2nd Round,8
+False,DREAM 5: Lightweight Grand Prix 2008 Final Round,10
+False,DREAM 6: Middleweight Grand Prix 2008 Final Round,12
+False,DREAM 7: Featherweight Grand Prix 2009 1st Round,9
+False,DREAM 8: Welterweight Grand Prix 2009 1st Round,10
+False,DREAM 9: Featherweight Grand Prix 2009 2nd Round,10
+False,DWCS 1.1,5
+False,DWCS 1.2,5
+False,DWCS 1.3,5
+False,DWCS 1.4,5
+False,DWCS 1.5,5
+False,DWCS 1.6,5
+False,DWCS 1.7,5
+False,DWCS 1.8,5
+False,DWCS 2.1,5
+False,DWCS 2.2,5
+False,DWCS 2.3,5
+False,DWCS 2.4,5
+False,DWCS 2.5,5
+False,DWCS 2.6,5
+False,DWCS 2.7,5
+False,DWCS 2.8,5
+False,DWCS 3.1,4
+False,DWCS 3.10,5
+False,DWCS 3.2,5
+False,DWCS 3.3,5
+False,DWCS 3.4,5
+False,DWCS 3.5,5
+False,DWCS 3.6,5
+False,DWCS 3.7,5
+False,DWCS 3.8,5
+False,DWCS 3.9,5
+False,DWCS 4.1,4
+False,DWCS 4.10,5
+False,DWCS 4.2,5
+False,DWCS 4.3,5
+False,DWCS 4.4,5
+False,DWCS 4.5,5
+False,DWCS 4.6,5
+False,DWCS 4.7,5
+False,DWCS 4.8,4
+False,DWCS 4.9,5
+False,DWCS 5.1,4
+False,DWCS 5.10,5
+False,DWCS 5.2,5
+False,DWCS 5.3,6
+False,DWCS 5.4,5
+False,DWCS 5.5,4
+False,DWCS 5.6,5
+False,DWCS 5.7,5
+False,DWCS 5.8,5
+False,DWCS 5.9,6
+False,DWCS 6.1,4
+False,DWCS 6.10,5
+False,DWCS 6.2,5
+False,DWCS 6.3,5
+False,DWCS 6.4,5
+False,DWCS 6.5,5
+False,DWCS 6.6,5
+False,DWCS 6.7,5
+False,DWCS 6.8,5
+False,DWCS 6.9,5
+False,DWCS 7.1,5
+False,DWCS 7.10,6
+False,DWCS 7.2,5
+False,DWCS 7.3,4
+False,DWCS 7.4,5
+False,DWCS 7.5,5
+False,DWCS 7.6,5
+False,DWCS 7.7,5
+False,DWCS 7.8,5
+False,DWCS 7.9,4
+False,DWCS 8.1,5
+False,DWCS 8.10,5
+False,DWCS 8.2,5
+False,DWCS 8.3,5
+False,DWCS 8.4,5
+False,DWCS 8.5,4
+False,DWCS 8.6,5
+False,DWCS 8.7,5
+False,DWCS 8.8,5
+False,DWCS 8.9,5
+False,DWCS 9.1,5
+False,DWCS 9.10,6
+False,DWCS 9.2,5
+False,DWCS 9.3,5
+False,DWCS 9.4,5
+False,DWCS 9.5,5
+False,DWCS 9.6,5
+False,DWCS 9.7,5
+False,DWCS 9.8,5
+False,DWCS 9.9,5
+False,DWCS Brazil 1.1,5
+False,DWCS Brazil 1.2,5
+False,DWCS Brazil 1.3,5
+False,Dynamite!! 2008,10
+False,Dynamite!! 2009,12
+False,Dynamite!! 2010,11
+False,EC 35,1
+False,EliteXC - Destiny,4
+False,EliteXC - Heat,6
+False,EliteXC - Primetime,5
+False,EliteXC - Renegade,5
+False,EliteXC - Return of the King,5
+False,EliteXC - ShoXC 1,1
+False,EliteXC - ShoXC 4,1
+False,EliteXC - Street Certified,5
+False,EliteXC - Unfinished Business,6
+False,EliteXC - Uprising,4
+False,FFC 9,1
+False,Floripa Fight 4,1
+False,Freedom Fight - Canada vs. USA,1
+False,Fury FC 1,1
+False,Fury FC 2,1
+False,Fury FC 4: High Voltage,1
+False,Fury FC 5: Final Conflict,2
+False,GC 26,1
+False,GC 27,2
+False,GC 5,1
+False,Gladiator FC - Day 2,1
+False,HCF - Destiny,2
+False,HCF - Title Wave,1
+False,Heat FC 2,1
+False,IFC - Global Domination,4
+False,IFC - Warriors Challenge 11,1
+False,IFL - 2007 Semifinals,2
+False,IFL - 2007 Team Championship Final,1
+False,IFL - Championship Final,1
+False,IFL - Connecticut 2008,1
+False,IFL - Gracie vs. Miletich,1
+False,IFL - Legends Championship 2006,1
+False,IFL - Moline,1
+False,IFL - World Grand Prix Semifinals,2
+False,Impact FC 1,1
+False,Inoki Bom-Ba-Ye 2001,1
+False,Inoki Bom-Ba-Ye 2002,1
+False,Inoki Bom-Ba-Ye 2003,3
+False,Invicta FC 1: Coenen vs. Ruyssen,1
+False,Invicta FC 2: McMann vs. Baszler,1
+False,Invicta FC 3: Penne vs. Sugiyuma,1
+False,Invicta FC 5: Penne vs. Waterson,1
+False,Invicta FC 6: Coenen vs. Cyborg,1
+False,Jungle Fight 1,2
+False,Jungle Fight 13,1
+False,Jungle Fight 2,1
+False,Jungle Fight 6,1
+False,K-1 - World GP 2007 in Amsterdam,1
+False,K-1 2001 Japan GP Final,1
+False,K-1 Beast 2004,1
+False,K-1 Dynamite!! 2004,1
+False,K-1 Dynamite!! 2006,1
+False,K-1 Dynamite!! 2007,1
+False,K-1 Dynamite!! USA,3
+False,K-1 Hero's 1,2
+False,K-1 Hero's 10,2
+False,K-1 Hero's 2,1
+False,K-1 Hero's 4,1
+False,K-1 Hero's 5,1
+False,K-1 Hero's 6,2
+False,K-1 Hero's 7,2
+False,K-1 Hero's 8,1
+False,K-1 Hero's Korea 2007,1
+False,K-1 Hero's Seoul,1
+False,K-1 ROMANEX,2
+False,K-1 World Grand Prix Hawaii,1
+False,K-1 World MAX 2005 Champions Challenge,1
+False,KOTC 1,1
+False,KOTC 14,1
+False,KOTC 15: Bad Intentions,1
+False,KOTC 17: San Jacinto,1
+False,KOTC 20: Crossroads,2
+False,KOTC 23: Sin City,1
+False,KOTC 24: Mayhem,2
+False,KOTC 33: After Shock,1
+False,KOTC 36: Unfinished Business,1
+False,M-1 - Slamm,1
+False,M-1 Global - Breakthrough,1
+False,M-1 Global - Fedor vs. Monson,1
+False,M-1 Global - Fedor vs. Rizzo,1
+False,Mass Destruction 15,1
+False,Meca 1,1
+False,Meca 2,1
+False,Meca 4,1
+False,Meca 5,1
+False,Meca 6,1
+False,Meca 7,1
+False,Meca 8,1
+False,Meca 9,1
+False,NJPW - Ultimate Crush,1
+False,ONE FC 3: War of the Lions,1
+False,Ortiz vs Shamrock 3: The Final Chapter,9
+False,PRIDE 1,6
+False,PRIDE 10: Return of the Warriors,10
+False,PRIDE 11: Battle of the Rising Sun,8
+False,PRIDE 12: Cold Fury,9
+False,PRIDE 13: Collision Course,8
+False,PRIDE 14: Clash of the Titans,9
+False,PRIDE 15: Raging Rumble,8
+False,PRIDE 16: Beasts from the East,7
+False,PRIDE 17: Championship Chaos,9
+False,PRIDE 18: Cold Fury 2,8
+False,PRIDE 19: Bad Blood,8
+False,PRIDE 2,6
+False,PRIDE 20: Armed and Ready,7
+False,PRIDE 21: Demolition,8
+False,PRIDE 22: Beasts from the East 2,8
+False,PRIDE 23: Championship Chaos 2,9
+False,PRIDE 24: Cold Fury 3,8
+False,PRIDE 25: Body Blow,8
+False,PRIDE 26: Bad to the Bone,7
+False,PRIDE 27: Inferno,7
+False,PRIDE 28: High Octane,9
+False,PRIDE 29: Fists Of Fire,10
+False,PRIDE 3,6
+False,PRIDE 30: Fully Loaded,8
+False,PRIDE 31: Unbreakable,9
+False,PRIDE 32: The Real Deal,8
+False,PRIDE 33: The Second Coming,9
+False,PRIDE 34: Kamikaze,8
+False,PRIDE 4,8
+False,PRIDE 5,6
+False,PRIDE 6,7
+False,PRIDE 7,6
+False,PRIDE 8,8
+False,PRIDE 9: New Blood,8
+False,PRIDE Bushido 1,11
+False,PRIDE Bushido 10,11
+False,PRIDE Bushido 11,11
+False,PRIDE Bushido 12,14
+False,PRIDE Bushido 13,12
+False,PRIDE Bushido 2,11
+False,PRIDE Bushido 3,12
+False,PRIDE Bushido 4,11
+False,PRIDE Bushido 5,8
+False,PRIDE Bushido 6,10
+False,PRIDE Bushido 7,10
+False,PRIDE Bushido 8,11
+False,PRIDE Bushido 9: The Tournament,14
+False,PRIDE Critical Countdown 2004,7
+False,PRIDE Critical Countdown 2005,8
+False,PRIDE Critical Countdown Absolute,9
+False,PRIDE Final Conflict 2003,8
+False,PRIDE Final Conflict 2004,7
+False,PRIDE Final Conflict 2005,7
+False,PRIDE Final Conflict Absolute,9
+False,PRIDE Grand Prix 2000 Finals,9
+False,PRIDE Grand Prix 2000 Opening Round,9
+False,PRIDE Shockwave 2002,5
+False,PRIDE Shockwave 2003,10
+False,PRIDE Shockwave 2004,11
+False,PRIDE Shockwave 2005,12
+False,PRIDE Shockwave 2006,10
+False,PRIDE The Best Vol.2,1
+False,PRIDE Total Elimination 2003,7
+False,PRIDE Total Elimination 2004,8
+False,PRIDE Total Elimination 2005,8
+False,PRIDE Total Elimination Absolute,8
+False,Pancrase - Rising 2,1
+False,Predator FC 1,1
+False,ProElite 1: Arlovski vs. Lopez,1
+False,ProElite 3: Da Spyder vs. Minowaman,1
+False,ROTR 4,1
+False,ROTR 6,1
+False,ROTR 8,2
+False,ROTR 9,2
+False,Road To UFC 5.1,10
+False,Road To UFC 5.2,10
+False,Road to UFC 1.1,5
+False,Road to UFC 1.2,4
+False,Road to UFC 1.3,4
+False,Road to UFC 1.4,5
+False,Road to UFC 1.5,4
+False,Road to UFC 1.6,5
+False,Road to UFC 2.1 + 2.2,10
+False,Road to UFC 2.3 + 2.4,10
+False,Road to UFC 2.5 + 2.6,9
+False,Road to UFC 2.7,3
+False,Road to UFC 3.1 + 3.2,9
+False,Road to UFC 3.3 + 3.4,9
+False,Road to UFC 3.5 + 3.6,10
+False,Road to UFC 4.1 + 4.2,10
+False,Road to UFC 4.3 + 4.4,10
+False,Road to UFC 4.5 + 4.6,11
+False,Sengoku - Fifth Battle,1
+False,Sengoku - First Battle,1
+False,Sengoku - Second Battle,1
+False,Sengoku - Seventh Battle,1
+False,Sengoku - Sixth Battle,2
+False,Sengoku - no Ran 2009,1
+False,Shooto - Back to Our Roots 1,1
+False,Shooto - Champion Carnival,1
+False,Shooto - To the Top 2,1
+False,Shooto - To the Top 7,1
+False,Shooto 2005 1/29,1
+False,Shooto 2005 11/6,1
+False,Shooto Brazil 9,1
+False,Show Fight 5,1
+False,Storm Samurai 12,1
+False,Strikeforce - At the Dome,10
+False,Strikeforce - At the Mansion 2,9
+False,Strikeforce - Barnett vs Cormier,9
+False,Strikeforce - Barnett vs. Kharitonov,10
+False,Strikeforce - Carano vs. Cyborg,9
+False,Strikeforce - Destruction,13
+False,Strikeforce - Diaz vs. Cyborg,10
+False,Strikeforce - Diaz vs. Daley,10
+False,Strikeforce - Diaz vs. Noons 2,7
+False,Strikeforce - Evolution,7
+False,Strikeforce - Fedor vs. Henderson,10
+False,Strikeforce - Fedor vs. Rogers,9
+False,Strikeforce - Fedor vs. Silva,10
+False,Strikeforce - Fedor vs. Werdum,8
+False,Strikeforce - Feijao vs. Henderson,10
+False,"Strikeforce - Four Men Enter, One Man Survives",13
+False,Strikeforce - Heavy Artillery,12
+False,Strikeforce - Henderson vs. Babalu,13
+False,Strikeforce - Houston,11
+False,Strikeforce - Lawler vs. Shields,11
+False,Strikeforce - Los Angeles,6
+False,Strikeforce - Marquardt vs Saffiedine,11
+False,Strikeforce - Melendez vs. Masvidal,9
+False,Strikeforce - Melendez vs. Thomson,12
+False,Strikeforce - Miami,12
+False,Strikeforce - Nashville,10
+False,Strikeforce - Overeem vs. Werdum,10
+False,Strikeforce - Payback,12
+False,Strikeforce - Playboy Mansion,12
+False,Strikeforce - Revenge,12
+False,Strikeforce - Rockhold vs Kennedy,9
+False,Strikeforce - Rockhold vs. Jardine,9
+False,Strikeforce - Rousey vs Kaufman,9
+False,Strikeforce - Shamrock vs. Baroni,14
+False,Strikeforce - Shamrock vs. Diaz,10
+False,Strikeforce - Shamrock vs. Gracie,11
+False,Strikeforce - Shamrock vs. Le,9
+False,Strikeforce - Tank vs. Buentello,10
+False,Strikeforce - Tate vs. Rousey,9
+False,Strikeforce - Triple Threat,13
+False,Strikeforce - Young Guns,9
+False,Strikeforce - Young Guns 2,9
+False,Strikeforce - Young Guns 3,8
+False,Strikeforce Challengers 1,9
+False,Strikeforce Challengers 10,7
+False,Strikeforce Challengers 11,6
+False,Strikeforce Challengers 12,8
+False,Strikeforce Challengers 13,14
+False,Strikeforce Challengers 14,7
+False,Strikeforce Challengers 15,9
+False,Strikeforce Challengers 16,8
+False,Strikeforce Challengers 17,9
+False,Strikeforce Challengers 18,9
+False,Strikeforce Challengers 19,9
+False,Strikeforce Challengers 2,11
+False,Strikeforce Challengers 20,9
+False,Strikeforce Challengers 3,11
+False,Strikeforce Challengers 4,9
+False,Strikeforce Challengers 5,11
+False,Strikeforce Challengers 6,6
+False,Strikeforce Challengers 7,6
+False,Strikeforce Challengers 8,6
+False,Strikeforce Challengers 9,5
+False,SuperBrawl 35,1
+False,SuperBrawl 38,1
+False,TKO 14,2
+False,TKO 16,1
+False,TKO 19,1
+False,TKO 29,1
+False,Titan Fighting Championship 19,1
+False,UCC 10,2
+False,UCC 11,1
+False,UCC 12,1
+False,UCC 7,1
+False,UCC Hawaii,1
+False,UFO - Legend,1
+False,Ultimate Gladiators,1
+False,Ultimate Glory 10: The Battle of Arnhem,1
+False,Ultimate Glory 11: A Decade of Fights,1
+False,Vale Tudo Japan 1998,1
+False,WAFF 2,1
+False,"WCFC - No Guts, No Glory",1
+False,WEC 10: Bragging Rights,1
+False,WEC 11: Evolution,1
+False,WEC 12: Halloween Fury 3,2
+False,WEC 13: Heavyweight Explosion,2
+False,WEC 15: Judgment Day,2
+False,WEC 16: Clash of the Titans 2,1
+False,WEC 17: Halloween Fury 4,3
+False,WEC 18: Unfinished Business,5
+False,WEC 19: Undisputed,2
+False,WEC 1: Princes of Pain,1
+False,WEC 20: Cinco de Mayhem,3
+False,WEC 21: Tapout,2
+False,WEC 22: The Hitmen,9
+False,WEC 23: Hot August Fights,13
+False,WEC 24: Full Force,9
+False,WEC 25: McCullough vs. Cope,9
+False,WEC 26: Condit vs. Alessio,10
+False,WEC 27: Marshall vs. McElfresh,9
+False,WEC 28: Faber vs. Farrar,9
+False,WEC 29: Condit vs. Larson,9
+False,WEC 30: McCullough vs. Crunkilton,10
+False,WEC 31: Faber vs. Curran,9
+False,WEC 32: Condit vs. Prater,10
+False,WEC 33: Marshall vs. Stann,10
+False,WEC 34: Faber vs. Pulver,11
+False,WEC 35: Condit vs. Miura,10
+False,WEC 36: Faber vs. Brown,10
+False,WEC 37: Torres vs. Tapia,10
+False,WEC 38: Varner vs. Cerrone,10
+False,WEC 39: Brown vs. Garcia,11
+False,WEC 3: All or Nothing,1
+False,WEC 40: Torres vs. Mizugaki,10
+False,WEC 41: Brown vs. Faber 2,10
+False,WEC 42: Torres vs. Bowles,11
+False,WEC 43: Cerrone vs. Henderson,10
+False,WEC 44: Brown vs. Aldo,10
+False,WEC 45: Cerrone vs. Ratcliff,10
+False,WEC 46: Varner vs. Henderson,10
+False,WEC 47: Bowles vs. Cruz,11
+False,WEC 48: Aldo vs. Faber,11
+False,WEC 49: Varner vs. Shalorus,11
+False,WEC 4: Rumble Under the Sun,2
+False,WEC 50: Cruz vs. Benavidez,10
+False,WEC 51: Aldo vs. Gamburyan,11
+False,WEC 52: Faber vs. Mizugaki,11
+False,WEC 53: Henderson vs. Pettis,11
+False,WEC 5: Halloween Fury,2
+False,WEC 6: Return of a Legend,4
+False,WEC 8: Halloween Fury 2,1
+False,WEC 9: Cold Blooded,2
+False,WEF 6/10,1
+False,WFA - King of the Streets,9
+False,WFA 1,8
+False,WFA 2,7
+False,WFA 3,7
+False,WFC 8: D-Day,1
+False,WPFC 1,1
+False,Yarrenoka! - New Year's Eve 2007,8
+True,Noche UFC: Grasso vs. Shevchenko 2,11
+True,Noche UFC: Lopes vs. Silva,14
+True,The Ultimate Fighter: A Champion Will Be Crowned Finale,11
+True,The Ultimate Fighter: A New World Champion Finale,11
+True,The Ultimate Fighter: American Top Team vs. Blackzilians Finale,11
+True,The Ultimate Fighter: Heavy Hitters Finale,13
+True,The Ultimate Fighter: Heavyweights Finale,10
+True,The Ultimate Fighter: Live Finale,10
+True,The Ultimate Fighter: Redemption Finale,11
+True,The Ultimate Fighter: Team Bisping vs Team Miller Finale,10
+True,The Ultimate Fighter: Team Carwin vs. Team Nelson Finale,11
+True,The Ultimate Fighter: Team Couture vs. Team Liddell Finale,9
+True,The Ultimate Fighter: Team Edgar vs. Team Penn Finale,11
+True,The Ultimate Fighter: Team GSP vs Team Koscheck Finale,11
+True,The Ultimate Fighter: Team Hughes vs. Team Franklin Finale,7
+True,The Ultimate Fighter: Team Hughes vs. Team Serra Finale,9
+True,The Ultimate Fighter: Team Joanna vs. Team Cláudia Finale,12
+True,The Ultimate Fighter: Team Jones vs. Team Sonnen Finale,12
+True,The Ultimate Fighter: Team Lesnar vs Team dos Santos Finale,11
+True,The Ultimate Fighter: Team Liddell vs Team Ortiz Finale,10
+True,The Ultimate Fighter: Team McGregor vs. Team Faber Finale,10
+True,The Ultimate Fighter: Team Nogueira vs. Team Mir Finale,10
+True,The Ultimate Fighter: Team Ortiz vs. Team Shamrock Finale,9
+True,The Ultimate Fighter: Team Pulver vs. Team Penn Finale,9
+True,The Ultimate Fighter: Team Rampage vs Team Forrest Finale,10
+True,The Ultimate Fighter: Team Rousey vs. Team Tate Finale,10
+True,The Ultimate Fighter: The Comeback Finale,8
+True,The Ultimate Fighter: Tournament of Champions Finale,12
+True,The Ultimate Fighter: Undefeated Finale,12
+True,The Ultimate Fighter: United States vs. United Kingdom Finale,10
+True,UFC - Ultimate Brazil,8
+True,UFC - Ultimate Japan,7
+True,UFC - Ultimate Ultimate '95,9
+True,UFC - Ultimate Ultimate '96,10
+True,UFC 100,11
+True,UFC 101: Declaration,11
+True,UFC 102: Couture vs Nogueira,11
+True,UFC 103: Franklin vs Belfort,13
+True,UFC 104: Machida vs Shogun,11
+True,UFC 105: Couture vs Vera,11
+True,UFC 106: Ortiz vs Griffin 2,10
+True,UFC 107: Penn vs Sanchez,11
+True,UFC 108: Evans vs Silva,10
+True,UFC 109: Relentless,11
+True,UFC 10: The Tournament,9
+True,UFC 110: Nogueira vs Velasquez,9
+True,UFC 111: St-Pierre vs Hardy,10
+True,UFC 112: Invincible,10
+True,UFC 113: Machida vs Shogun 2,11
+True,UFC 114: Rampage vs Evans,11
+True,UFC 115: Liddell vs Franklin,11
+True,UFC 116: Lesnar vs Carwin,11
+True,UFC 117: Silva vs Sonnen,11
+True,UFC 118: Edgar vs Penn 2,10
+True,UFC 119: Mir vs Cro Cop,11
+True,UFC 11: The Proving Ground,8
+True,UFC 120: Bisping vs Akiyama,10
+True,UFC 121: Lesnar vs Velasquez,11
+True,UFC 122: Marquardt vs Okami,10
+True,UFC 123: Rampage vs Machida,11
+True,UFC 124: St-Pierre vs Koscheck 2,11
+True,UFC 125: Resolution,11
+True,UFC 126: Silva vs Belfort,11
+True,UFC 127: Penn vs Fitch,12
+True,UFC 128: Shogun vs Jones,12
+True,UFC 129: St-Pierre vs Shields,12
+True,UFC 12: Judgement Day,9
+True,UFC 130: Rampage vs Hamill,10
+True,UFC 131: Dos Santos vs Carwin,12
+True,UFC 132: Cruz vs Faber,11
+True,UFC 133: Evans vs Ortiz 2,11
+True,UFC 134: Silva vs Okami,12
+True,UFC 135: Jones vs Rampage,10
+True,UFC 136: Edgar vs Maynard 3,11
+True,UFC 137: Penn vs Diaz,11
+True,UFC 138: Leben vs Munoz,10
+True,UFC 139: Shogun vs Henderson,12
+True,UFC 13: The Ultimate Force,9
+True,UFC 140: Jones vs Machida,12
+True,UFC 141: Lesnar vs Overeem,10
+True,UFC 142: Aldo vs Mendes,10
+True,UFC 143: Diaz vs Condit,11
+True,UFC 144: Edgar vs Henderson,12
+True,UFC 145: Jones vs Evans,12
+True,UFC 146: Dos Santos vs Mir,12
+True,UFC 147: Silva vs Franklin 2,11
+True,UFC 148: Silva vs Sonnen 2,11
+True,UFC 149: Faber vs Barao,11
+True,UFC 14: Showdown,9
+True,UFC 150: Henderson vs Edgar II,10
+True,UFC 152: Jones vs Belfort,12
+True,UFC 153: Silva vs Bonnar,12
+True,UFC 154: St-Pierre vs Condit,12
+True,UFC 155: Dos Santos vs Velasquez II,12
+True,UFC 156: Aldo vs Edgar,11
+True,UFC 157: Rousey vs Carmouche,12
+True,UFC 158: St-Pierre vs Diaz,12
+True,UFC 159: Jones vs Sonnen,11
+True,UFC 15: Collision Course,7
+True,UFC 160: Velasquez vs Silva 2,12
+True,UFC 161: Evans vs Henderson,11
+True,UFC 162: Silva vs Weidman,11
+True,UFC 163: Aldo vs Jung,12
+True,UFC 164: Henderson vs Pettis 2,12
+True,UFC 165: Jones vs Gustafsson,13
+True,UFC 166: Velasquez vs Dos Santos 3,13
+True,UFC 167: St-Pierre vs Hendricks,12
+True,UFC 168: Weidman vs Silva 2,11
+True,UFC 169: Barao vs Faber 2,12
+True,UFC 16: Battle in the Bayou,8
+True,UFC 170: Rousey vs McMann,11
+True,UFC 171: Hendricks vs Lawler,13
+True,UFC 172: Jones vs Teixeira,10
+True,UFC 173: Barao vs Dillashaw,12
+True,UFC 174: Johnson vs Bagautinov,11
+True,UFC 175: Weidman vs Machida,10
+True,UFC 177: Dillashaw vs Soto,8
+True,UFC 178: Johnson vs Cariaso,11
+True,UFC 179: Aldo vs Mendes 2,11
+True,UFC 17: Redemption,9
+True,UFC 180: Werdum vs Hunt,11
+True,UFC 181: Hendricks vs Lawler II,11
+True,UFC 182: Jones vs Cormier,11
+True,UFC 183: Silva vs Diaz,11
+True,UFC 184: Rousey vs Zingano,11
+True,UFC 185: Pettis vs Dos Anjos,12
+True,UFC 186: Johnson vs Horiguchi,12
+True,UFC 187: Johnson vs Cormier,11
+True,UFC 188: Velasquez vs Werdum,11
+True,UFC 189: Mendes vs McGregor,11
+True,UFC 18: The Road to the Heavyweight Title,7
+True,UFC 190: Rousey vs Correia,13
+True,UFC 191: Johnson vs Dodson 2,11
+True,UFC 192: Cormier vs Gustafsson,12
+True,UFC 193: Rousey vs Holm,13
+True,UFC 194: Aldo vs McGregor,12
+True,UFC 195: Lawler vs Condit,12
+True,UFC 196: McGregor vs Diaz,12
+True,UFC 197: Jones vs Saint Preux,12
+True,UFC 198: Werdum vs Miocic,12
+True,UFC 199: Rockhold vs. Bisping 2,13
+True,UFC 19: Ultimate Young Guns,7
+True,UFC 1: The Beginning,8
+True,UFC 200: Tate vs Nunes,12
+True,UFC 201: Lawler vs. Woodley,11
+True,UFC 202: Diaz vs. McGregor 2,12
+True,UFC 203: Miocic vs. Overeem,10
+True,UFC 204: Bisping vs. Henderson,11
+True,UFC 205: Alvarez vs McGregor,11
+True,UFC 206: Holloway vs. Pettis,12
+True,UFC 207: Nunes vs. Rousey,10
+True,UFC 208: Holm vs. De Randamie,10
+True,UFC 209: Woodley vs. Thompson 2,11
+True,UFC 20: Battle for the Gold,7
+True,UFC 210: Cormier vs. Johnson 2,13
+True,UFC 211: Miocic vs. Dos Santos,12
+True,UFC 212: Aldo vs. Holloway,12
+True,UFC 213: Romero vs. Whittaker,11
+True,UFC 214: Cormier vs. Jones 2,12
+True,UFC 215: Nunes vs Shevchenko 2,11
+True,UFC 216: Ferguson vs. Lee,11
+True,UFC 217: Bisping vs. St-Pierre,11
+True,UFC 218: Holloway vs. Aldo 2,13
+True,UFC 219: Cyborg vs. Holm,10
+True,UFC 21: Return of the Champions,8
+True,UFC 220: Miocic vs. Ngannou,11
+True,UFC 221: Romero vs. Rockhold,12
+True,UFC 222: Cyborg vs. Kunitskaya,12
+True,UFC 223: Khabib vs. Iaquinta,9
+True,UFC 224: Nunes vs. Pennington,13
+True,UFC 225: Whittaker vs. Romero 2,13
+True,UFC 226: Miocic vs. Cormier,11
+True,UFC 227: Dillashaw vs. Garbrandt 2,12
+True,UFC 228: Woodley vs. Till,13
+True,UFC 229: Khabib vs. McGregor,12
+True,UFC 22: Only One Can be Champion,8
+True,UFC 230: Cormier vs. Lewis,12
+True,UFC 231: Holloway vs. Ortega,13
+True,UFC 232: Jones vs. Gustafsson 2,13
+True,UFC 234: Adesanya vs. Silva,11
+True,UFC 235: Jones vs. Smith,12
+True,UFC 236: Holloway vs. Poirier 2,13
+True,UFC 237: Namajunas vs. Andrade,12
+True,UFC 238: Cejudo vs. Moraes,13
+True,UFC 239: Jones vs. Santos,12
+True,UFC 23: Ultimate Japan 2,7
+True,UFC 240: Holloway vs. Edgar,11
+True,UFC 241: Cormier vs. Miocic 2,12
+True,UFC 242: Khabib vs. Poirier,13
+True,UFC 243: Whittaker vs. Adesanya,11
+True,UFC 244: Masvidal vs. Diaz,12
+True,UFC 245: Usman vs. Covington,13
+True,UFC 246: McGregor vs. Cowboy,11
+True,UFC 247: Jones vs. Reyes,12
+True,UFC 248: Adesanya vs. Romero,11
+True,UFC 249: Ferguson vs. Gaethje,11
+True,UFC 24: First Defense,7
+True,UFC 250: Nunes vs. Spencer,12
+True,UFC 251: Usman vs. Masvidal,13
+True,UFC 252: Miocic vs. Cormier 3,11
+True,UFC 253: Adesanya vs. Costa,11
+True,UFC 254: Khabib vs. Gaethje,12
+True,UFC 255: Figueiredo vs. Perez,12
+True,UFC 256: Figueiredo vs. Moreno,10
+True,UFC 257: Poirier vs. McGregor,11
+True,UFC 258: Usman vs. Burns,10
+True,UFC 259: Blachowicz vs. Adesanya,15
+True,UFC 25: Ultimate Japan 3,6
+True,UFC 260: Miocic vs. Ngannou,10
+True,UFC 261: Usman vs. Masvidal 2,13
+True,UFC 262: Oliveira vs. Chandler,12
+True,UFC 263: Adesanya vs. Vettori 2,14
+True,UFC 264: Poirier vs. McGregor 3,12
+True,UFC 265: Lewis vs. Gane,13
+True,UFC 266: Volkanovski vs. Ortega,13
+True,UFC 267: Blachowicz vs. Teixeira,14
+True,UFC 268: Usman vs. Covington 2,14
+True,UFC 269: Oliveira vs. Poirier,14
+True,UFC 26: Ultimate Field Of Dreams,8
+True,UFC 270: Ngannou vs. Gane,11
+True,UFC 271: Adesanya vs. Whittaker 2,14
+True,UFC 272: Covington vs. Masvidal,13
+True,UFC 273: Volkanovski vs. The Korean Zombie,12
+True,UFC 274: Oliveira vs. Gaethje,14
+True,UFC 275: Teixeira vs. Prochazka,11
+True,UFC 276: Adesanya vs. Cannonier,12
+True,UFC 277: Pena vs. Nunes 2,13
+True,UFC 278: Usman vs. Edwards,12
+True,UFC 279: Diaz vs. Ferguson,13
+True,UFC 27: Ultimate Bad Boyz,8
+True,UFC 280: Oliveira vs. Makhachev,12
+True,UFC 281: Adesanya vs. Pereira,14
+True,UFC 282: Blachowicz vs. Ankalaev,12
+True,UFC 283: Teixeira vs. Hill,15
+True,UFC 284: Makhachev vs. Volkanovski,13
+True,UFC 285: Jones vs. Gane,14
+True,UFC 286: Edwards vs. Usman 3,15
+True,UFC 287: Pereira vs. Adesanya 2,12
+True,UFC 288: Sterling vs. Cejudo,12
+True,UFC 289: Nunes vs. Aldana,11
+True,UFC 28: High Stakes,7
+True,UFC 290: Volkanovski vs. Rodriguez,13
+True,UFC 291: Poirier vs. Gaethje 2,11
+True,UFC 292: Sterling vs. O'Malley,12
+True,UFC 293: Adesanya vs. Strickland,12
+True,UFC 294: Makhachev vs. Volkanovski 2,13
+True,UFC 295: Prochazka vs. Pereira,13
+True,UFC 296: Edwards vs. Covington,12
+True,UFC 297: Strickland vs. Du Plessis,12
+True,UFC 298: Volkanovski vs. Topuria,12
+True,UFC 299: O'Malley vs. Vera 2,14
+True,UFC 29: Defense of the Belts,7
+True,UFC 2: No Way Out,15
+True,UFC 300: Pereira vs. Hill,13
+True,UFC 301: Pantoja vs. Erceg,13
+True,UFC 302: Makhachev vs. Poirier,12
+True,UFC 303: Pereira vs. Prochazka 2,13
+True,UFC 304: Edwards vs. Muhammad 2,14
+True,UFC 305: Du Plessis vs. Adesanya,12
+True,UFC 306: Riyadh Season Noche UFC,10
+True,UFC 307: Pereira vs. Rountree Jr.,12
+True,UFC 308: Topuria vs. Holloway,13
+True,UFC 309: Jones vs. Miocic,12
+True,UFC 30: Battle on the Boardwalk,8
+True,UFC 310: Pantoja vs. Asakura,14
+True,UFC 311: Makhachev vs. Moicano,13
+True,UFC 312: Du Plessis vs. Strickland 2,12
+True,UFC 313: Pereira vs. Ankalaev,10
+True,UFC 314: Volkanovski vs. Lopes,13
+True,UFC 315: Muhammad vs. Della Maddalena,12
+True,UFC 316: Dvalishvili vs. O'Malley 2,13
+True,UFC 317: Topuria vs. Oliveira,11
+True,UFC 318: Holloway vs. Poirier 3,14
+True,UFC 319: Du Plessis vs. Chimaev,12
+True,UFC 31: Locked and Loaded,8
+True,UFC 320: Ankalaev vs. Pereira 2,14
+True,UFC 321: Aspinall vs. Gane,13
+True,UFC 322: Della Maddalena vs. Makhachev,14
+True,UFC 323: Dvalishvili vs. Yan 2,14
+True,UFC 324: Gaethje vs. Pimblett,11
+True,UFC 325: Volkanovski vs. Lopes 2,13
+True,UFC 326: Holloway vs. Oliveira 2,12
+True,UFC 327: Prochazka vs. Ulberg,12
+True,UFC 328: Chimaev vs. Strickland,13
+True,UFC 329: McGregor vs. Holloway 2,14
+True,UFC 32: Showdown in the Meadowlands,8
+True,UFC 33: Victory in Vegas,8
+True,UFC 34: High Voltage,8
+True,UFC 35: Throwdown,8
+True,UFC 36: Worlds Collide,8
+True,UFC 37.5: As Real As It Gets,6
+True,UFC 37: High Impact,8
+True,UFC 38: Brawl at the Hall,7
+True,UFC 39: The Warriors Return,8
+True,UFC 3: The American Dream,6
+True,UFC 40: Vendetta,8
+True,UFC 41: Onslaught,8
+True,UFC 42: Sudden Impact,8
+True,UFC 43: Meltdown,8
+True,UFC 44: Undisputed,9
+True,UFC 45: Revolution,8
+True,UFC 46: Supernatural,8
+True,UFC 47: It's On!,8
+True,UFC 48: Payback,8
+True,UFC 49: Unfinished Business,8
+True,UFC 4: Revenge of the Warriors,10
+True,UFC 50: The War Of '04,7
+True,UFC 51: Super Saturday,9
+True,UFC 52: Couture vs Liddell 2,8
+True,UFC 53: Heavy Hitters,8
+True,UFC 54: Boiling Point,8
+True,UFC 55: Fury,8
+True,UFC 56: Full Force,8
+True,UFC 57: Liddell vs Couture 3,9
+True,UFC 58: USA vs Canada,8
+True,UFC 59: Reality Check,9
+True,UFC 5: The Return of the Beast,10
+True,UFC 60: Hughes vs Gracie,9
+True,UFC 61: Bitter Rivals,9
+True,UFC 62: Liddell vs Sobral,9
+True,UFC 63: Hughes vs Penn,9
+True,UFC 64: Unstoppable,8
+True,UFC 65: Bad Intentions,9
+True,UFC 66: Liddell vs Ortiz 2,9
+True,UFC 67: All or Nothing,9
+True,UFC 68: The Uprising,9
+True,UFC 69: Shootout,9
+True,UFC 6: Clash of the Titans,10
+True,UFC 70: Nations Collide,10
+True,UFC 71: Liddell vs Jackson,9
+True,UFC 72: Victory,8
+True,UFC 73: Stacked,9
+True,UFC 74: Respect,9
+True,UFC 75: Champion vs Champion,9
+True,UFC 76: Knockout,9
+True,UFC 77: Hostile Territory,9
+True,UFC 78: Validation,9
+True,UFC 79: Nemesis,10
+True,UFC 7: The Brawl in Buffalo,11
+True,UFC 80: Rapid Fire,9
+True,UFC 81: Breaking Point,9
+True,UFC 82: Pride of a Champion,10
+True,UFC 83: Serra vs St-Pierre 2,11
+True,UFC 84: Ill Will,11
+True,UFC 85: Bedlam,11
+True,UFC 86: Jackson vs Griffin,9
+True,UFC 87: Seek And Destroy,10
+True,UFC 88: Breakthrough,9
+True,UFC 89: Bisping vs Leben,11
+True,UFC 8: David vs Goliath,9
+True,UFC 90: Silva vs Cote,10
+True,UFC 91: Couture vs Lesnar,9
+True,UFC 92: The Ultimate 2008,10
+True,UFC 93: Franklin vs Henderson,10
+True,UFC 94: St-Pierre vs Penn 2,10
+True,UFC 95: Sanchez vs Stevenson,10
+True,UFC 96: Jackson vs Jardine,10
+True,UFC 97: Redemption,12
+True,UFC 98: Evans vs Machida,11
+True,UFC 99: The Comeback,12
+True,UFC 9: Motor City Madness,7
+True,UFC Fight Night - Fight for the Troops,10
+True,UFC Fight Night 1,8
+True,UFC Fight Night 2,7
+True,UFC Fight Night 3,8
+True,UFC Fight Night 4,9
+True,UFC Fight Night 5,9
+True,UFC Fight Night 56: Shogun vs Saint Preux,10
+True,UFC Fight Night 6,9
+True,UFC Fight Night: Adesanya vs. Imavov,11
+True,UFC Fight Night: Adesanya vs. Pyfer,13
+True,UFC Fight Night: Allen vs. Costa,13
+True,UFC Fight Night: Allen vs. Craig,14
+True,UFC Fight Night: Allen vs. Curtis 2,12
+True,UFC Fight Night: Almeida vs Garbrandt,12
+True,UFC Fight Night: Almeida vs. Lewis,10
+True,UFC Fight Night: Alvarez vs. Poirier 2,13
+True,UFC Fight Night: Anderson vs. Blachowicz,13
+True,UFC Fight Night: Andrade vs. Blanchfield,11
+True,UFC Fight Night: Andrade vs. Zhang,11
+True,UFC Fight Night: Ankalaev vs. Guskov,12
+True,UFC Fight Night: Ankalaev vs. Walker 2,11
+True,UFC Fight Night: Arlovski vs. Barnett,11
+True,UFC Fight Night: Aspinall vs. Tybura,15
+True,UFC Fight Night: Assuncao vs. Moraes 2,13
+True,UFC Fight Night: Bader vs Saint Preux,10
+True,UFC Fight Night: Bader vs. Nogueira,12
+True,UFC Fight Night: Barboza vs. Chikadze,12
+True,UFC Fight Night: Barboza vs. Gaethje,13
+True,UFC Fight Night: Barboza vs. Lee,11
+True,UFC Fight Night: Barboza vs. Murphy,12
+True,UFC Fight Night: Barnett vs Nelson,10
+True,UFC Fight Night: Bautista vs. Oliveira,13
+True,UFC Fight Night: Belfort vs Henderson 2,11
+True,UFC Fight Night: Belfort vs Henderson 3,13
+True,UFC Fight Night: Belfort vs. Gastelum,12
+True,UFC Fight Night: Benavidez vs. Figueiredo,12
+True,UFC Fight Night: Bermudez vs. The Korean Zombie,12
+True,UFC Fight Night: Bigfoot vs Arlovski,11
+True,UFC Fight Night: Bigfoot vs Mir,11
+True,UFC Fight Night: Bisping vs Kennedy,13
+True,UFC Fight Night: Bisping vs Le,10
+True,UFC Fight Night: Bisping vs Leites,12
+True,UFC Fight Night: Bisping vs. Gastelum,12
+True,UFC Fight Night: Blachowicz vs. Jacare,12
+True,UFC Fight Night: Blachowicz vs. Rakic,11
+True,UFC Fight Night: Blachowicz vs. Santos,13
+True,UFC Fight Night: Blanchfield vs. Barber,9
+True,UFC Fight Night: Blanchfield vs. Fiorot,13
+True,UFC Fight Night: Blaydes vs. Aspinall,14
+True,UFC Fight Night: Blaydes vs. Daukaus,12
+True,UFC Fight Night: Blaydes vs. Dos Santos,12
+True,UFC Fight Night: Blaydes vs. Lewis,12
+True,UFC Fight Night: Blaydes vs. Ngannou 2,12
+True,UFC Fight Night: Blaydes vs. Volkov,12
+True,UFC Fight Night: Boetsch vs Henderson,12
+True,UFC Fight Night: Bonfim vs. Brown,12
+True,UFC Fight Night: Brown vs Silva,13
+True,UFC Fight Night: Brunson vs. Holland,10
+True,UFC Fight Night: Brunson vs. Machida,12
+True,UFC Fight Night: Brunson vs. Shahbazyan,8
+True,UFC Fight Night: Brunson vs. Till,9
+True,UFC Fight Night: Burns vs. Brady,12
+True,UFC Fight Night: Burns vs. Malott,12
+True,UFC Fight Night: Burns vs. Morales,11
+True,UFC Fight Night: Cannonier vs. Borralho,11
+True,UFC Fight Night: Cannonier vs. Gastelum,12
+True,UFC Fight Night: Cannonier vs. Imavov,14
+True,UFC Fight Night: Cannonier vs. Rodrigues,12
+True,UFC Fight Night: Cannonier vs. Strickland,13
+True,UFC Fight Night: Cejudo vs. Dillashaw,13
+True,UFC Fight Night: Cejudo vs. Song,12
+True,UFC Fight Night: Cerrone vs. Medeiros,12
+True,UFC Fight Night: Cerrone vs. Till,11
+True,UFC Fight Night: Chiesa vs. Lee,13
+True,UFC Fight Night: Chiesa vs. Magny,14
+True,UFC Fight Night: Condit vs Alves,12
+True,UFC Fight Night: Condit vs Kampmann,11
+True,UFC Fight Night: Condit vs Kampmann 2,12
+True,UFC Fight Night: Costa vs. Vettori,14
+True,UFC Fight Night: Covington vs. Buckley,13
+True,UFC Fight Night: Covington vs. Lawler,12
+True,UFC Fight Night: Covington vs. Woodley,14
+True,UFC Fight Night: Cowboy vs Cowboy,13
+True,UFC Fight Night: Cowboy vs Miller,11
+True,UFC Fight Night: Cowboy vs. Edwards,13
+True,UFC Fight Night: Cowboy vs. Gaethje,12
+True,UFC Fight Night: Cyborg vs. Lansberg,13
+True,UFC Fight Night: Dariush vs. Tsarukyan,12
+True,UFC Fight Night: Dawson vs. Green,10
+True,UFC Fight Night: De Randamie vs. Ladd,12
+True,UFC Fight Night: De Ridder vs. Allen,13
+True,UFC Fight Night: Della Maddalena vs. Prates,13
+True,UFC Fight Night: Dern vs. Hill,12
+True,UFC Fight Night: Dern vs. Ribas 2,14
+True,UFC Fight Night: Dern vs. Rodriguez,9
+True,UFC Fight Night: Dern vs. Yan,11
+True,UFC Fight Night: Diaz vs Guillard,10
+True,UFC Fight Night: Diaz vs Neer,10
+True,UFC Fight Night: Dillashaw vs Cruz,13
+True,UFC Fight Night: Dolidze vs. Hernandez,12
+True,UFC Fight Night: Dolidze vs. Imavov,13
+True,UFC Fight Night: Dos Anjos vs. Alvarez,12
+True,UFC Fight Night: Dos Anjos vs. Edwards,13
+True,UFC Fight Night: Dos Anjos vs. Ferguson,13
+True,UFC Fight Night: Dos Anjos vs. Fiziev,11
+True,UFC Fight Night: Dos Anjos vs. Lee,13
+True,UFC Fight Night: Dos Santos vs. Ivanov,13
+True,UFC Fight Night: Dos Santos vs. Tuivasa,12
+True,UFC Fight Night: Du Plessis vs. Usman,12
+True,UFC Fight Night: Edgar vs Faber,12
+True,UFC Fight Night: Edgar vs Swanson,12
+True,UFC Fight Night: Edgar vs. The Korean Zombie,13
+True,UFC Fight Night: Edwards vs. Brady,13
+True,UFC Fight Night: Edwards vs. Muhammad,13
+True,UFC Fight Night: Emmett vs. Murphy,12
+True,UFC Fight Night: Emmett vs. Stephens,12
+True,UFC Fight Night: Emmett vs. Topuria,13
+True,UFC Fight Night: Emmett vs. Vallejos,14
+True,UFC Fight Night: Evans vs Salmon,8
+True,UFC Fight Night: Evloev vs. Murphy,13
+True,UFC Fight Night: Eye vs. Calvillo,10
+True,UFC Fight Night: Felder vs. Dos Anjos,9
+True,UFC Fight Night: Felder vs. Hooker,12
+True,UFC Fight Night: Fight for the Troops 2,11
+True,UFC Fight Night: Fight for the Troops 3,13
+True,UFC Fight Night: Figueiredo vs. Benavidez 2,12
+True,UFC Fight Night: Fiziev vs. Gamrot,11
+True,UFC Fight Night: Fiziev vs. Torres,13
+True,UFC Fight Night: Florian vs Gomi,11
+True,UFC Fight Night: Florian vs Lauzon,12
+True,UFC Fight Night: Font vs. Aldo,13
+True,UFC Fight Night: Font vs. Garbrandt,12
+True,UFC Fight Night: Font vs. Vera,11
+True,UFC Fight Night: Gaethje vs. Vick,13
+True,UFC Fight Night: Gamrot vs. Salkilld,12
+True,UFC Fight Night: Gane vs. Spivac,11
+True,UFC Fight Night: Gane vs. Tuivasa,12
+True,UFC Fight Night: Gane vs. Volkov,13
+True,UFC Fight Night: Garcia vs. Onama,13
+True,UFC Fight Night: Gonzaga vs Cro Cop 2,12
+True,UFC Fight Night: Grasso vs. Araujo,11
+True,UFC Fight Night: Gustafsson vs Manuwa,9
+True,UFC Fight Night: Gustafsson vs. Smith,12
+True,UFC Fight Night: Gustafsson vs. Teixeira,12
+True,UFC Fight Night: Hall vs. Silva,11
+True,UFC Fight Night: Hall vs. Strickland,10
+True,UFC Fight Night: Henderson vs Dos Anjos,11
+True,UFC Fight Night: Henderson vs Khabilov,11
+True,UFC Fight Night: Henderson vs Masvidal,11
+True,UFC Fight Night: Henderson vs Thatch,10
+True,UFC Fight Night: Hendricks vs Thompson,12
+True,UFC Fight Night: Hermansson vs. Cannonier,13
+True,UFC Fight Night: Hermansson vs. Pyfer,14
+True,UFC Fight Night: Hermansson vs. Strickland,13
+True,UFC Fight Night: Hermansson vs. Vettori,8
+True,UFC Fight Night: Hernandez vs. Pereira,11
+True,UFC Fight Night: Hill vs. Rountree Jr.,12
+True,UFC Fight Night: Holloway vs Oliveira,12
+True,UFC Fight Night: Holloway vs. Allen,14
+True,UFC Fight Night: Holloway vs. Kattar,10
+True,UFC Fight Night: Holloway vs. Rodriguez,11
+True,UFC Fight Night: Holloway vs. The Korean Zombie,13
+True,UFC Fight Night: Holm vs. Aldana,11
+True,UFC Fight Night: Holm vs. Bueno Silva,13
+True,UFC Fight Night: Holm vs. Correia,12
+True,UFC Fight Night: Holm vs. Vieira,11
+True,UFC Fight Night: Holohan vs Smolka,10
+True,UFC Fight Night: Hunt vs Bigfoot,11
+True,UFC Fight Night: Hunt vs Mir,12
+True,UFC Fight Night: Hunt vs Nelson,12
+True,UFC Fight Night: Hunt vs. Oleinik,12
+True,UFC Fight Night: Iaquinta vs. Cowboy,12
+True,UFC Fight Night: Imavov vs. Borralho,13
+True,UFC Fight Night: Jacare vs Mousasi,9
+True,UFC Fight Night: Jacare vs. Brunson 2,12
+True,UFC Fight Night: Jacare vs. Hermansson,13
+True,UFC Fight Night: Jedrzejczyk vs Penne,11
+True,UFC Fight Night: Joanna vs. Waterson,14
+True,UFC Fight Night: Jung vs. Ige,12
+True,UFC Fight Night: Kape vs. Almabayev,10
+True,UFC Fight Night: Kape vs. Horiguchi,12
+True,UFC Fight Night: Kara-France vs. Albazi,13
+True,UFC Fight Night: Kattar vs. Allen,11
+True,UFC Fight Night: Kattar vs. Chikadze,10
+True,UFC Fight Night: Kattar vs. Emmett,13
+True,UFC Fight Night: Kattar vs. Ige,11
+True,UFC Fight Night: Kim vs Hathaway,8
+True,UFC Fight Night: Korean Zombie vs. Rodriguez,12
+True,UFC Fight Night: Ladd vs. Dumont,10
+True,UFC Fight Night: Lauzon vs Stephens,10
+True,UFC Fight Night: Lawler vs. Dos Anjos,11
+True,UFC Fight Night: Lee vs. Iaquinta,12
+True,UFC Fight Night: Lee vs. Oliveira,12
+True,UFC Fight Night: Lemos vs. Andrade,11
+True,UFC Fight Night: Lemos vs. Jandiroba,11
+True,UFC Fight Night: Lewis vs. Abdurakhimov,12
+True,UFC Fight Night: Lewis vs. Browne,11
+True,UFC Fight Night: Lewis vs. Daukaus,13
+True,UFC Fight Night: Lewis vs. Dos Santos,13
+True,UFC Fight Night: Lewis vs. Hunt,11
+True,UFC Fight Night: Lewis vs. Nascimento,12
+True,UFC Fight Night: Lewis vs. Oleinik,12
+True,UFC Fight Night: Lewis vs. Spivac,11
+True,UFC Fight Night: Lewis vs. Teixeira,12
+True,UFC Fight Night: Lineker vs. Dodson,12
+True,UFC Fight Night: Luque vs. Dos Anjos,13
+True,UFC Fight Night: Luque vs. Muhammad,14
+True,UFC Fight Night: MacDonald vs Saffiedine,12
+True,UFC Fight Night: MacDonald vs Thompson,13
+True,UFC Fight Night: Machado Garry vs. Prates,14
+True,UFC Fight Night: Machida vs Dollaway,12
+True,UFC Fight Night: Machida vs Mousasi,12
+True,UFC Fight Night: Machida vs Munoz,12
+True,UFC Fight Night: Machida vs Romero,9
+True,UFC Fight Night: Machida vs. Anders,11
+True,UFC Fight Night: Magny vs Gastelum,13
+True,UFC Fight Night: Magny vs. Ponzinibbio,12
+True,UFC Fight Night: Magny vs. Prates,11
+True,UFC Fight Night: Maia vs LaFlare,12
+True,UFC Fight Night: Maia vs Shields,10
+True,UFC Fight Night: Maia vs. Askren,11
+True,UFC Fight Night: Maia vs. Usman,13
+True,UFC Fight Night: Makhachev vs. Green,11
+True,UFC Fight Night: Makhachev vs. Moises,10
+True,UFC Fight Night: Manuwa vs. Anderson,11
+True,UFC Fight Night: Marquardt vs Palhares,10
+True,UFC Fight Night: Marreta vs. Anders,14
+True,UFC Fight Night: Maynard vs Diaz,11
+True,UFC Fight Night: McDonald vs. Lineker,12
+True,UFC Fight Night: McGregor vs Brandao,10
+True,UFC Fight Night: McGregor vs Siver,12
+True,UFC Fight Night: Medic vs. Rodriguez,14
+True,UFC Fight Night: Mendes vs Lamas,10
+True,UFC Fight Night: Minotauro vs Nelson,8
+True,UFC Fight Night: Miocic vs Hunt,12
+True,UFC Fight Night: Miocic vs Maldonado,12
+True,UFC Fight Night: Mir vs Duffee,12
+True,UFC Fight Night: Moicano vs. Duncan,13
+True,UFC Fight Night: Moicano vs. Saint Denis,14
+True,UFC Fight Night: Moicano vs. The Korean Zombie,11
+True,UFC Fight Night: Moraes vs. Sandhagen,13
+True,UFC Fight Night: Moreno vs. Albazi,13
+True,UFC Fight Night: Moreno vs. Erceg,12
+True,UFC Fight Night: Moreno vs. Kavanagh,13
+True,UFC Fight Night: Moreno vs. Royval 2,12
+True,UFC Fight Night: Mousasi vs. Hall 2,13
+True,UFC Fight Night: Muhammad vs. Bonfim,12
+True,UFC Fight Night: Munhoz vs. Edgar,9
+True,UFC Fight Night: Muniz vs. Allen,10
+True,UFC Fight Night: Munoz vs Mousasi,10
+True,UFC Fight Night: Namajunas vs. Cortez,12
+True,UFC Fight Night: Namajunas vs. VanZant,12
+True,UFC Fight Night: Nelson vs Story,11
+True,UFC Fight Night: Nelson vs. Ponzinibbio,12
+True,UFC Fight Night: Ngannou vs. Dos Santos,12
+True,UFC Fight Night: Ngannou vs. Velasquez,12
+True,UFC Fight Night: Nicolau vs. Perez,13
+True,UFC Fight Night: Nogueira vs Davis,12
+True,UFC Fight Night: Nzechukwu vs. Cutelaba,11
+True,UFC Fight Night: Oezdemir vs. Smith,13
+True,UFC Fight Night: Oliveira vs. Gamrot,12
+True,UFC Fight Night: Ortega vs. Rodriguez,12
+True,UFC Fight Night: Ortega vs. The Korean Zombie,11
+True,UFC Fight Night: Overeem vs Arlovski,13
+True,UFC Fight Night: Overeem vs. Harris,11
+True,UFC Fight Night: Overeem vs. Oleinik,11
+True,UFC Fight Night: Overeem vs. Rozenstruik,12
+True,UFC Fight Night: Overeem vs. Sakai,7
+True,UFC Fight Night: Overeem vs. Volkov,12
+True,UFC Fight Night: Pavlovich vs. Blaydes,11
+True,UFC Fight Night: Perez vs. Taira,11
+True,UFC Fight Night: Pettis vs. Moreno,12
+True,UFC Fight Night: Poirier vs. Gaethje,14
+True,UFC Fight Night: Poirier vs. Hooker,10
+True,UFC Fight Night: Poirier vs. Johnson,12
+True,UFC Fight Night: Poirier vs. Pettis,13
+True,UFC Fight Night: Reyes vs. Prochazka,11
+True,UFC Fight Night: Reyes vs. Weidman,13
+True,UFC Fight Night: Ribas vs. Namajunas,13
+True,UFC Fight Night: Rivera vs. Moraes,12
+True,UFC Fight Night: Rockhold vs Bisping,11
+True,UFC Fight Night: Rockhold vs Philippou,12
+True,UFC Fight Night: Rockhold vs. Branch,10
+True,UFC Fight Night: Rodriguez vs. Caceres,12
+True,UFC Fight Night: Rodriguez vs. Lemos,11
+True,UFC Fight Night: Rodriguez vs. Penn,12
+True,UFC Fight Night: Rodriguez vs. Stephens,12
+True,UFC Fight Night: Rodriguez vs. Waterson,9
+True,UFC Fight Night: Rothwell vs Dos Santos,13
+True,UFC Fight Night: Royval vs. Kape,12
+True,UFC Fight Night: Royval vs. Taira,12
+True,UFC Fight Night: Rozenstruik vs. Almeida,11
+True,UFC Fight Night: Rozenstruik vs. Gane,9
+True,UFC Fight Night: Rozenstruik vs. Gaziev,11
+True,UFC Fight Night: Rozenstruik vs. Sakai,13
+True,UFC Fight Night: Saffiedine vs Lim,10
+True,UFC Fight Night: Saint Preux vs. Okami,10
+True,UFC Fight Night: Sanchez vs Riggs,9
+True,UFC Fight Night: Sandhagen vs. Dillashaw,11
+True,UFC Fight Night: Sandhagen vs. Figueiredo,12
+True,UFC Fight Night: Sandhagen vs. Font,12
+True,UFC Fight Night: Sandhagen vs. Nurmagomedov,13
+True,UFC Fight Night: Sandhagen vs. Song,13
+True,UFC Fight Night: Santos vs. Ankalaev,14
+True,UFC Fight Night: Santos vs. Hill,10
+True,UFC Fight Night: Santos vs. Teixeira,10
+True,UFC Fight Night: Santos vs. Walker,12
+True,UFC Fight Night: Shevchenko vs. Carmouche 2,13
+True,UFC Fight Night: Shields vs Ellenberger,12
+True,UFC Fight Night: Shogun vs Henderson 2,11
+True,UFC Fight Night: Shogun vs Sonnen,13
+True,UFC Fight Night: Shogun vs. Smith,13
+True,UFC Fight Night: Silva vs Bisping,13
+True,UFC Fight Night: Smith vs. Clark,10
+True,UFC Fight Night: Smith vs. Rakic,10
+True,UFC Fight Night: Smith vs. Spann,14
+True,UFC Fight Night: Smith vs. Teixeira,10
+True,UFC Fight Night: Song vs. Figueiredo,13
+True,UFC Fight Night: Song vs. Gutierrez,11
+True,UFC Fight Night: Song vs. Simon,11
+True,UFC Fight Night: Stephens vs. Choi,11
+True,UFC Fight Night: Sterling vs. Zalal,13
+True,UFC Fight Night: Stevenson vs Guillard,9
+True,UFC Fight Night: Stout vs Fisher,9
+True,UFC Fight Night: Strickland vs. Hernandez,14
+True,UFC Fight Night: Strickland vs. Imavov,11
+True,UFC Fight Night: Strickland vs. Magomedov,12
+True,UFC Fight Night: Swanson vs Stephens,11
+True,UFC Fight Night: Swanson vs. Lobov,13
+True,UFC Fight Night: Swanson vs. Ortega,13
+True,UFC Fight Night: Swick vs Burkman,9
+True,UFC Fight Night: Taira vs. Park,12
+True,UFC Fight Night: Te Huna vs Marquardt,10
+True,UFC Fight Night: Teixeira vs Bader,11
+True,UFC Fight Night: Teixeira vs Saint Preux,13
+True,UFC Fight Night: Thomas vs Florian,9
+True,UFC Fight Night: Thompson vs. Holland,14
+True,UFC Fight Night: Thompson vs. Neal,12
+True,UFC Fight Night: Thompson vs. Pettis,12
+True,UFC Fight Night: Thompson vs. Till,11
+True,UFC Fight Night: Till vs. Masvidal,12
+True,UFC Fight Night: Tsarukyan vs. Gamrot,12
+True,UFC Fight Night: Tsarukyan vs. Hooker,14
+True,UFC Fight Night: Tuivasa vs. Tybura,13
+True,UFC Fight Night: Tybura vs. Spivac 2,10
+True,UFC Fight Night: Ulberg vs. Reyes,12
+True,UFC Fight Night: Usman vs. Buckley,13
+True,UFC Fight Night: Vera vs. Cruz,13
+True,UFC Fight Night: Vera vs. Sandhagen,10
+True,UFC Fight Night: Vettori vs. Cannonier,12
+True,UFC Fight Night: Vettori vs. Dolidze 2,13
+True,UFC Fight Night: Vettori vs. Holland,13
+True,UFC Fight Night: Vieira vs. Tate,11
+True,UFC Fight Night: Volkov vs. Aspinall,12
+True,UFC Fight Night: Volkov vs. Rozenstruik,14
+True,UFC Fight Night: Volkov vs. Struve,12
+True,UFC Fight Night: Walker vs. Hill,12
+True,UFC Fight Night: Walker vs. Zhang,12
+True,UFC Fight Night: Waterson vs. Hill,12
+True,UFC Fight Night: Weidman vs. Gastelum,13
+True,UFC Fight Night: Werdum vs. Tybura,13
+True,UFC Fight Night: Werdum vs. Volkov,10
+True,UFC Fight Night: Whittaker vs. Aliskerov,11
+True,UFC Fight Night: Whittaker vs. Brunson,13
+True,UFC Fight Night: Whittaker vs. De Ridder,12
+True,UFC Fight Night: Whittaker vs. Gastelum,10
+True,UFC Fight Night: Whittaker vs. Till,15
+True,UFC Fight Night: Woodley vs. Burns,11
+True,UFC Fight Night: Yan vs. Dvalishvili,13
+True,UFC Fight Night: Yan vs. Figueiredo,13
+True,UFC Fight Night: Yusuff vs. Barboza,11
+True,UFC Fight Night: Zabit vs. Kattar,13
+True,UFC Freedom 250,7
+True,UFC Live: Cruz vs Johnson,10
+True,UFC Live: Hardy vs Lytle,12
+True,UFC Live: Jones vs Matyushenko,10
+True,UFC Live: Kongo vs Barry,11
+True,UFC Live: Sanchez vs Kampmann,11
+True,UFC Live: Vera vs Jones,11
+True,UFC Macao: Franklin vs Le,9
+True,UFC on FOX: Diaz vs Miller,12
+True,UFC on FOX: Dillashaw vs. Barao II,12
+True,UFC on FOX: Dos Anjos vs. Cowboy 2,13
+True,UFC on FOX: Dos Santos vs Miocic,12
+True,UFC on FOX: Evans vs Davis,10
+True,UFC on FOX: Gustafsson vs Johnson,12
+True,UFC on FOX: Henderson vs Diaz,11
+True,UFC on FOX: Henderson vs Melendez,12
+True,UFC on FOX: Henderson vs Thomson,11
+True,UFC on FOX: Holm vs. Shevchenko,11
+True,UFC on FOX: Johnson vs Dodson,11
+True,UFC on FOX: Johnson vs Moraga,12
+True,UFC on FOX: Johnson vs. Bader,13
+True,UFC on FOX: Johnson vs. Benavidez 2,11
+True,UFC on FOX: Johnson vs. Reis,13
+True,UFC on FOX: Lawler vs Brown,12
+True,UFC on FOX: Machida vs Rockhold,11
+True,UFC on FOX: Maia vs. Condit,10
+True,UFC on FOX: Shevchenko vs. Pena,12
+True,UFC on FOX: Shogun vs Vera,10
+True,UFC on FOX: Teixeira vs Evans,11
+True,UFC on FOX: VanZant vs. Waterson,13
+True,UFC on FOX: Velasquez vs Dos Santos,10
+True,UFC on FOX: Werdum vs Browne,13
+True,UFC on FUEL TV: Barao vs McDonald,12
+True,UFC on FUEL TV: Gustafsson vs Silva,12
+True,UFC on FUEL TV: Korean Zombie vs Poirier,12
+True,UFC on FUEL TV: Mousasi vs Latifi,13
+True,UFC on FUEL TV: Munoz vs Weidman,11
+True,UFC on FUEL TV: Nogueira vs. Werdum,12
+True,UFC on FUEL TV: Sanchez vs Ellenberger,9
+True,UFC on FUEL TV: Silva vs. Stann,11
+True,UFC on FUEL TV: Struve vs Miocic,11
+True,UFC on FX: Alves vs Kampmann,11
+True,UFC on FX: Belfort vs Bisping,11
+True,UFC on FX: Belfort vs. Rockhold,13
+True,UFC on FX: Browne vs Bigfoot,10
+True,UFC on FX: Guillard vs Miller,10
+True,UFC on FX: Johnson vs McCall,12
+True,UFC on FX: Maynard vs Guida,12
+True,UFC on FX: Sotiropoulos vs Pearson,10
+True,UFC: Silva vs Irvin,11
