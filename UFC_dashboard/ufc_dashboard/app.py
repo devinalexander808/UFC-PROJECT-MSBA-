@@ -9,7 +9,8 @@ from portraits import official, portrait_html
 from urllib.parse import quote
 from engine import load, fit, fighter_rows, profile, matchup
 from live_data import load_live
-from ufcalendar_feed import cards as api_cards, active_ids, photo
+from ufcalendar_feed import cards as api_cards, active_ids
+from portrait_lookup import resolve_photo
 from corner import predict, neutral
 from radar import comparison
 from fight_cards import history_html
@@ -30,7 +31,7 @@ def live():
     except Exception as exc: return data()[0], [], "Live feed rejected: "+str(exc)
 e,eligible,meta,v,t,imp=data()
 st.markdown('<div class="eyebrow">CAL POLY MSBA / MACHINE LEARNING PROJECT</div><div class="hero">UFC <span style="color:#ef4444">FIGHT PREDICTOR</span></div><p class="muted">UFC matchup intelligence · research prototype</p>',unsafe_allow_html=True)
-st.caption('API diagnostic build 2 · UFCalendar')
+st.caption('API diagnostic build 3 · Wikimedia portraits')
 page=st.radio('Navigation',['Fight Predictor','Upcoming Events','Model Performance'],horizontal=True,label_visibility='collapsed')
 if page=='Fight Predictor':
     rows=histories(); latest=rows.event_date.max()
@@ -59,12 +60,7 @@ if page=='Fight Predictor':
     def card(col,fid,color):
         name=names[fid]; url,img=official(name); safe=html.escape(name)
         with col:
-            try:
-                image=photo(active[fid]['id'])
-            except Exception as exc:
-                log.warning("Portrait lookup failed: %s", type(exc).__name__)
-                st.caption("Portrait request failed: "+type(exc).__name__)
-                image=None
+            image=resolve_photo(name, active[fid]["id"], use_api=False) if not img else None
             st.markdown(portrait_html(name,image[0] if image else img,color),unsafe_allow_html=True)
             if image:
                 st.caption('Photo: '+image[1]+' · '+image[2]); st.link_button('Photo source',image[3])
@@ -110,7 +106,7 @@ elif page=='Upcoming Events':
         st.info('No verified upcoming cards loaded. Configure an authorized feed; no matchups or probabilities are invented.')
     else:
         event=st.selectbox('Select event',sorted({(x['date'],x['event']) for x in cards}),format_func=lambda x:f'{x[0]} | {x[1]}')
-        st.checkbox("Load available event portraits (uses API quota)",key="load_event_photos")
+        st.checkbox("Load available event portraits (no UFCalendar quota)",key="load_event_photos",value=True)
         rows=histories(); model,_=trained()
         date=today
         for fight in [x for x in cards if (x['date'],x['event'])==event]:
@@ -119,14 +115,10 @@ elif page=='Upcoming Events':
                 a,b=st.columns(2)
                 for col,side in [(a,'red'),(b,'blue')]:
                     name=fight[side+'_name']; url,img=official(name)
-                    try:
-                        image=photo(fight.get(side+'_api')) if st.session_state.get('load_event_photos',False) else None
-                    except Exception as exc:
-                        log.warning("Event portrait failed: %s",type(exc).__name__); image=None
+                    image=resolve_photo(name) if not img and st.session_state.get("load_event_photos",True) else None
                     if image: img=image[0]
                     with col:
                         st.markdown(portrait_html(name,img,'#ff6268' if side=='red' else '#65a9ff'),unsafe_allow_html=True)
-                        st.subheader(name)
                         if image:
                             st.caption("Photo: "+image[1]+" · "+image[2]); st.link_button("Photo source",image[3])
                         if url: st.link_button('UFC profile',url)
