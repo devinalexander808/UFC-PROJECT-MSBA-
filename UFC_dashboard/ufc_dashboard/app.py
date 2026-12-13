@@ -9,7 +9,8 @@ from portraits import official, portrait_html
 from urllib.parse import quote
 from engine import load, fit, fighter_rows, profile, matchup
 from live_data import load_live
-from ufcalendar_feed import cards as api_cards, active_ids
+from ufcalendar_feed import active_ids
+from public_cards import cards as public_cards
 from portrait_lookup import resolve_photo
 from corner import predict, neutral
 from radar import comparison
@@ -31,7 +32,7 @@ def live():
     except Exception as exc: return data()[0], [], "Live feed rejected: "+str(exc)
 e,eligible,meta,v,t,imp=data()
 st.markdown('<div class="eyebrow">CAL POLY MSBA / MACHINE LEARNING PROJECT</div><div class="hero">UFC <span style="color:#ef4444">FIGHT PREDICTOR</span></div><p class="muted">UFC matchup intelligence · research prototype</p>',unsafe_allow_html=True)
-st.caption('API diagnostic build 4 · Local portrait pilot')
+st.caption('Build 5 · Public schedule and local portraits')
 page=st.radio('Navigation',['Fight Predictor','Upcoming Events','Model Performance'],horizontal=True,label_visibility='collapsed')
 if page=='Fight Predictor':
     rows=histories(); latest=rows.event_date.max()
@@ -47,7 +48,7 @@ if page=='Fight Predictor':
         active=active_ids(e); ids=[k for k in ids if k in active]
         st.caption(f'Active roster: UFCalendar · {len(active)} matched fighters · {len(ids)} in selected division.')
     except Exception as exc:
-        st.warning('Active roster unavailable: '+str(exc)); st.stop()
+        st.warning('Active roster unavailable; showing historical fighters, not a verified current roster.')
     if len(ids)<2: st.info('Not enough recorded fighters in this division.'); st.stop()
     for key,default,idx in [('red_id','Charles Oliveira',0),('blue_id','Justin Gaethje',1)]:
         if st.session_state.get(key) not in ids: st.session_state[key]=next((k for k in ids if names[k]==default),ids[idx])
@@ -60,7 +61,7 @@ if page=='Fight Predictor':
     def card(col,fid,color):
         name=names[fid]; url,img=official(name); safe=html.escape(name)
         with col:
-            image=resolve_photo(name, active[fid]["id"], use_api=False) if not img else None
+            image=resolve_photo(name)
             st.markdown(portrait_html(name,image[0] if image else img,color),unsafe_allow_html=True)
             if image:
                 st.caption('Photo: '+image[1]+' · '+image[2]); st.markdown('[Photo source]('+image[3]+') · [License]('+('https://creativecommons.org/publicdomain/zero/1.0/' if image[2]=='CC0 1.0' else 'https://creativecommons.org/licenses/by-sa/4.0/')+')')
@@ -94,7 +95,7 @@ elif page=='Upcoming Events':
     st.subheader('Upcoming UFC events')
     live_rows, cards, status=live()
     try:
-        cards=api_cards(e); status="UFCalendar schedule · cached up to seven days"
+        cards,status=public_cards(e)
     except Exception as exc:
         st.warning("Schedule unavailable: "+str(exc))
     st.caption(status)
@@ -112,10 +113,11 @@ elif page=='Upcoming Events':
         for fight in [x for x in cards if (x['date'],x['event'])==event]:
             with st.container(border=True):
                 st.caption(str(fight.get('card_section','Fight'))+' | '+fight['weight'])
+                if fight.get('source'): st.link_button('Schedule source',fight['source'])
                 a,b=st.columns(2)
                 for col,side in [(a,'red'),(b,'blue')]:
                     name=fight[side+'_name']; url,img=official(name)
-                    image=resolve_photo(name) if not img and st.session_state.get("load_event_photos",True) else None
+                    image=resolve_photo(name) if st.session_state.get("load_event_photos",True) else None
                     if image: img=image[0]
                     with col:
                         st.markdown(portrait_html(name,img,'#ff6268' if side=='red' else '#65a9ff'),unsafe_allow_html=True)
