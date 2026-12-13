@@ -31,28 +31,38 @@ def parse_card(soup,event,day,url):
 @st.cache_data(ttl=86400,show_spinner=False)
 def schedule():
     fallback=json.loads((ROOT/'schedule_snapshot.json').read_text()); today=date.today().isoformat()
+    fallback=[x for x in fallback if x['date']>=today]
+    events={}; result=[]; failed=[]; empty=[]
     try:
-        soup=get(INDEX); events=[]
+        soup=get(INDEX)
         for table in soup.select('table.wikitable'):
             rows=table.find_all('tr')
             if not rows: continue
-            headers=[text(x) for x in cells(rows[0])]
-            if headers[:2]!=['Event','Date']: continue
+            headers=[text(x).lower() for x in cells(rows[0])]
+            if 'event' not in headers or 'date' not in headers: continue
+            ei,di=headers.index('event'),headers.index('date')
             for row in rows[1:]:
                 c=cells(row)
-                if len(c)<2: continue
-                day=pd.to_datetime(text(c[1]),errors='coerce')
-                a=c[0].find('a',href=True)
+                if len(c)<=max(ei,di): continue
+                day=pd.to_datetime(text(c[di]),errors='coerce')
+                a=c[ei].find('a',href=True)
                 if pd.notna(day) and day.date().isoformat()>=today and a and a['href'].startswith(('/wiki/','./')):
-                    href=a['href']; url=urljoin(INDEX,href); events.append((day.date().isoformat(),text(c[0]),url))
-            break
-        result=[]
-        for day,event,url in sorted(events)[:5]:
-            try: result.extend(parse_card(get(url),event,day,url))
-            except requests.RequestException: pass
-        if result: return result,'Wikipedia schedule; provisional, check official UFC schedule.'
-    except Exception: pass
-    return [x for x in fallback if x['date']>=today],'Saved Wikipedia snapshot (2026-12-12); may be stale.'
+                    url=urljoin(INDEX,a['href']); events[url]=(day.date().isoformat(),text(c[ei]))
+        for url,(day,event) in sorted(events.items(),key=lambda x:x[1]):
+            try:
+                card=parse_card(get(url),event,day,url)
+                if card: result.extend(card)
+                else: empty.append(event)
+            except Exception: failed.append(event)
+        if events:
+            # Do not mix stale fights into successfully refreshed cards.
+            missing=set(failed+empty)
+            result.extend(dict(x, snapshot=True) for x in fallback if x['event'] in missing)
+            return result, f'Wikipedia: {len(events)} future events discovered; {len(failed)} fetch failures; {len(empty)} cards without parsed matchups. Unavailable cards: '+', '.join(failed+empty)+'. Check UFC official schedule.'
+    except Exception as exc:
+        return fallback,'Saved snapshot (2026-12-12); live schedule failed: '+type(exc).__name__
+    return fallback,'Saved snapshot (2026-12-12); no future event links parsed.'
+
 def cards(base):
     pairs=pd.concat([base[[c+'_fighter_id',c+'_fighter_name']].set_axis(['id','name'],axis=1) for c in ['r','b']]).dropna().drop_duplicates()
     lookup={k:g.id.iloc[0] for k,g in pairs.groupby(pairs.name.map(norm)) if g.id.nunique()==1}
