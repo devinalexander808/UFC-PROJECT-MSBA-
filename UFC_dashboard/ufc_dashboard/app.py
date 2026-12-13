@@ -31,7 +31,7 @@ def live():
     except Exception as exc: return data()[0], [], "Live feed rejected: "+str(exc)
 e,eligible,meta,v,t,imp=data()
 st.markdown('<div class="eyebrow">CAL POLY MSBA / MACHINE LEARNING PROJECT</div><div class="hero">UFC <span style="color:#ef4444">FIGHT PREDICTOR</span></div><p class="muted">UFC matchup intelligence · research prototype</p>',unsafe_allow_html=True)
-st.caption('API diagnostic build 3 · Wikimedia portraits')
+st.caption('API diagnostic build 4 · Local portrait pilot')
 page=st.radio('Navigation',['Fight Predictor','Upcoming Events','Model Performance'],horizontal=True,label_visibility='collapsed')
 if page=='Fight Predictor':
     rows=histories(); latest=rows.event_date.max()
@@ -63,7 +63,7 @@ if page=='Fight Predictor':
             image=resolve_photo(name, active[fid]["id"], use_api=False) if not img else None
             st.markdown(portrait_html(name,image[0] if image else img,color),unsafe_allow_html=True)
             if image:
-                st.caption('Photo: '+image[1]+' · '+image[2]); st.link_button('Photo source',image[3])
+                st.caption('Photo: '+image[1]+' · '+image[2]); st.markdown('[Photo source]('+image[3]+') · [License]('+('https://creativecommons.org/publicdomain/zero/1.0/' if image[2]=='CC0 1.0' else 'https://creativecommons.org/licenses/by-sa/4.0/')+')')
             st.link_button('Official UFC profile' if url else 'Find fighter on UFC.com',url or 'https://www.ufc.com/search?search='+quote(name),width='stretch')
     a,b=st.columns(2); card(a,red,'#ff6268'); card(b,blue,'#65a9ff')
     if page=='Fight Predictor':
@@ -120,7 +120,7 @@ elif page=='Upcoming Events':
                     with col:
                         st.markdown(portrait_html(name,img,'#ff6268' if side=='red' else '#65a9ff'),unsafe_allow_html=True)
                         if image:
-                            st.caption("Photo: "+image[1]+" · "+image[2]); st.link_button("Photo source",image[3])
+                            st.caption("Photo: "+image[1]+" · "+image[2]); st.markdown("[Photo source]("+image[3]+") · [License]("+("https://creativecommons.org/publicdomain/zero/1.0/" if image[2]=="CC0 1.0" else "https://creativecommons.org/licenses/by-sa/4.0/")+")")
                         if url: st.link_button('UFC profile',url)
                 try:
                     # Corner-neutral predictions do not require confirmed corners.
