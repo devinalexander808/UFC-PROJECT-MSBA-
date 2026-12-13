@@ -1,0 +1,232 @@
+[
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Yair Rodríguez",
+    "blue_name": "Steve Garcia",
+    "weight": "Featherweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Daniel Rodriguez",
+    "blue_name": "Roberto Soldić",
+    "weight": "Welterweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Geoff Neal",
+    "blue_name": "Chris Curtis",
+    "weight": "Welterweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Chidi Njokuani",
+    "blue_name": "Ignacio Bahamondes",
+    "weight": "Welterweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Ryan Spann",
+    "blue_name": "Louie Sutherland",
+    "weight": "Heavyweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Kennedy Nzechukwu",
+    "blue_name": "Elisha Ellison",
+    "weight": "Heavyweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Gilbert Urbina",
+    "blue_name": "Robert Valentin",
+    "weight": "Middleweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Alden Coria",
+    "blue_name": "Michael Aljarouj",
+    "weight": "Flyweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Carlos Diego Ferreira",
+    "blue_name": "MarQuel Mederos",
+    "weight": "Lightweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Magomed Zaynukov",
+    "blue_name": "Piero Guaylupo",
+    "weight": "Lightweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "John Garza",
+    "blue_name": "Toshiomi Kazama",
+    "weight": "Bantamweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Steven Asplund",
+    "blue_name": "Gökhan Saricam",
+    "weight": "Heavyweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Rodriguez vs. Garcia",
+    "date": "2027-01-16",
+    "red_name": "Sam Hughes",
+    "blue_name": "Karolina Kowalkiewicz",
+    "weight": "Women's Strawweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Rodr%C3%ADguez_vs._Garcia"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Gabriel Bonfim",
+    "blue_name": "Sean Brady",
+    "weight": "Welterweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Pat Sabatini",
+    "blue_name": "Vinicius Oliveira",
+    "weight": "Featherweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Neil Magny",
+    "blue_name": "Daniil Donchenko",
+    "weight": "Welterweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Azamat Bekoev",
+    "blue_name": "Eric McConico",
+    "weight": "Middleweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Yadier del Valle",
+    "blue_name": "Ezra Elliott",
+    "weight": "Featherweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Trent Miller",
+    "blue_name": "Nick Klein",
+    "weight": "Middleweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Ramon Taveras",
+    "blue_name": "Roman Puga",
+    "weight": "Featherweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Jamall Emmers",
+    "blue_name": "Ramiro Jiménez",
+    "weight": "Featherweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Anna Melisano",
+    "blue_name": "Marina Spasić",
+    "weight": "Women's Strawweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  },
+  {
+    "event": "UFC Fight Night: Bonfim vs. Brady",
+    "date": "2027-01-23",
+    "red_name": "Smilla Sundell",
+    "blue_name": "Melissa Mullins",
+    "weight": "Women's Bantamweight",
+    "title": false,
+    "card_section": "Scheduled bout",
+    "source": "https://en.wikipedia.org/wiki/UFC_Fight_Night:_Bonfim_vs._Brady"
+  }
+]
